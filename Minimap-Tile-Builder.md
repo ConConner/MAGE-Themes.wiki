@@ -1,0 +1,3 @@
+The Minimap Tile Builder is a convenient way to design new minimap tiles. This is preferred over using a graphics editor, since the minimap palettes have duplicate colors in them. In other words, the tile builder will assign the correct colors, ensuring that tiles appear correctly when unexplored and explored. However, you should check if the tile you want already exists. Remember that you can flip tiles horizontally and vertically.
+
+You can choose what appears on each of the four sides of the tile, such as walls and hatches. You can also choose what appears in the middle, such as (un)obtained tanks and save rooms. When you hit apply, it will overwrite the graphics of the currently selected tile.
