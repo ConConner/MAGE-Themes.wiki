@@ -1,0 +1,9 @@
+One of the most convenient features MAGE has is the ability test changes by loading directly into a room. When you test a room, MAGE will create a temporary ROM that is opened with the saved emulator. If no emulator path is set, MAGE will prompt you to select an emulator to use. If you use this feature from the menu strip or toolbar, you will have to input your starting position within the room. However, you can choose a position directly from the main window by right-clicking (in object editing mode) and selecting "Test room here", or by hovering over the location and pressing 'T'.
+
+By default, Samus starts with all her abilities. In Fusion, the debug menu is enabled, and in Zero Mission, the item toggle menu is enabled. Unfortunately, the debug menu was removed from Zero Mission. This feature allows for very fast and convenient testing, so put it to good use.
+
+In MAGE Themes the Test Room feature got reworked for Zero Mission. Opening it through menu strip, toolbar or right-click menu opens a item selection screen similar to the status screen from Zero Mission. Almost all items can be toggled there and the tank values can be adjusted. On the bottom you can set the starting position as well as the suit state and wether the debug menu should be enabled or not (this allows you to turn items on or off in-game).  
+Click play at the top right to start the test or cancel on the top left to leave the window.  
+The window remembers the last used values.  
+If you open the Test Room window through the right-click menu, you don't need to input any coordinates.  
+Using the 'T' shortcut does not open the window and just uses the last input values.
