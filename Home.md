@@ -8,7 +8,7 @@ If not specified, assume that everything described works for both MAGE 1.4 and M
 Currently both versions are **only** compatible with the **North American (U)** version of each game.
 
 Bug reports and questions for MAGE 1.4 should be directed to the [MAGE thread on the Metroid Construction forums](https://forum.metroidconstruction.com/index.php/topic,3969.0.html).  
-Bug reports, feature requests and questions for [MAGE Themes should be directed to the MAGE Themes thread](https://forum.metroidconstruction.com/index.php/topic,5757.0.html).
+Bug reports, feature requests and questions for MAGE Themes should be directed to the [MAGE Themes thread](https://forum.metroidconstruction.com/index.php/topic,5757.0.html).
 
 The newest updates for both versions can be found in their respective forum threads.
 
