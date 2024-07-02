@@ -1,0 +1,3 @@
+The weapon editor is used for editing the various aspects of each weapon. This editor has a tree-like structure, which goes from more general weapons to more specific weapons. For beams, you can edit their damage, cooldown (number of frames before you can fire again), limit (maximum number of projectiles on screen), spawn (how far from Samus it spawns), and speed. There are similar values for missiles, except that they have multiple values for speed. Bombs are also similar, but they have timer values as well.
+
+You can open the [[Graphics Editor]] or [[Palette Editor]] for each weapon by clicking on one of the buttons. For Fusion, each weapon has its own graphics and palette. For Zero Mission, missiles and bombs are part of a large chunk of graphics.
