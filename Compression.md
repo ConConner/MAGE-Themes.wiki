@@ -1,0 +1,1 @@
+Under "Tools > Compression", there are options to compress or decompress binary files using LZ77 compression. This may not be useful if you do all of your editing within MAGE, but it may be helpful if you are manually inserting data with a hex editor.
