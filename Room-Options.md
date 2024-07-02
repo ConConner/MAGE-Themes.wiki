@@ -1,5 +1,5 @@
 The "Room Options" window provides a couple of simple functions. The first one lets you clear a background or clipdata. This gives every block a value of 0 for the backgrounds you selected.  
 **MAGE Themes** also lets you clear Sprites, Scrolls, Doors or the entire room.
 
-You can also resize a room by changing its width or height in blocks. Because of RAM limitations, the width multiplied by the height must be less than 0x1800. You can set width or height to any single byte value (besides 0), but ideally you should set it so that the number of screens is a whole number. This determines the size of the room on the map. Based on the RAM limitations, the maximum possible room sizes (in screens) are 1x25, 2x17, 3x12, 4x9, 5x7, 6x6, 7x5, 9x4, 11x3, and 16x2.
+You can also resize a room by changing its width or height in blocks. Because of RAM limitations, the width multiplied by the height must be less than 0x1800. You can set width or height to any single byte value (besides 0), but ideally you should set it so that the number of screens is a whole number. This determines the size of the room on the map. Based on the RAM limitations, the maximum possible room sizes (in screens) are 1x25, 2x17, 3x12, 4x9, 5x7, 6x6, 7x5, 9x4, 11x3, and 16x2.  
 **In MAGE Themes** you can also directly input screens instead of blocks.
