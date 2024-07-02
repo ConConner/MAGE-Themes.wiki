@@ -1,0 +1,7 @@
+Because of the VRAM limitations of GBA games, there's a limited amount of space for sprite graphics. Therefore, Fusion and Zero Mission use spritesets in order to properly allocate space for each sprite within a room. Each sprite uses between 0-8 graphics rows. One row corresponds to 0x400 bytes of graphics data and one palette of 16 colors.
+
+Each spriteset can have up to 15 sprites and has room for 8 graphics rows. Selecting "Add slot" will place a new slot at the end of the list, and selecting "Remove slot" will delete the currently selected slot. After selecting a slot, you can change which sprite appears in that slot or which graphics row it occupies. Some sprites don't take up any graphics rows, since they use graphics that are always available in every room (see [generic sprite graphics](https://labk.org/mage/technical.html#generic-sprite-graphics)). These sprites should be placed in graphics row 8.
+
+It is important that the graphics of any two sprites don't overlap (unless those two sprites actually share the same graphics). Otherwise, their graphics will be messed up in-game. Many bosses take up all 8 graphics rows, which is why they are the only sprite within their spritesets. You should also make sure that none of the sprite graphics extend past the bottom of the 8 rows. If either of these problems is detected, the editor will give you a warning.
+
+If your spriteset is used within a room that displays text (this could also be due to tanks and items), make sure to not use rows 6 and 7 since they will be used to store the text graphics.
