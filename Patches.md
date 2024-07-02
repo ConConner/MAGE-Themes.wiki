@@ -1,0 +1,1 @@
+You can find a list of patches under the "Tools" menu. It will also show you which patches have been applied. If you would like to submit a patch, make a post in the MAGE thread.
