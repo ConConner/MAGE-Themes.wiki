@@ -1,0 +1,4 @@
+The connection editor has four main purposes: editing area connections, event based connections, location names, and hatch lock events.
+
+# Area Connections
+In order to connect a door to a new area, the door's type must be "Area connection" (from the "Edit door" window) and it must be part of the area connections list. In order to add a new area connection, simply select the source area and door, along with the area you want to connect it to. The door it connects to can be changed from the "Edit door" window. Area connections have an instant transition (not the slower, panning transition). Hatches cannot be used for area connections.
