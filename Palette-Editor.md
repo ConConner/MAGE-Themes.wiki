@@ -1,0 +1,3 @@
+The palette editor is used for modifying individual colors. You can also import or export palettes. After selecting a color, you can modify it by changing each of the three color components. The resulting color is shown along with its 15-bit value (the format used by GBA games) and its 24-bit value (the format used by most computers). Any changes made to the palette will only be kept if you hit "Apply". If you change the offset or number of rows, the changes will be discarded. You can also import and export palettes in a few different formats.  
+
+**In MAGE Themes** you can input a color in 24-bit hex format in the "HTML" field. This will automatically select the closest 15-bit color.
