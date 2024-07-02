@@ -7,4 +7,4 @@ When modifying a map, there are a few things to keep in mind. Map coordinates fo
 You can add new minimap tiles if necessary. To do so, open the minimap editor, click "Edit GFX", and export as raw. Use a hex editor to make the file 16 KB (0x4000 bytes). Import the modified file, then apply the "Add minimap tiles" patch. When you open the minimap editor, it will show you the extra rows that were added.
 
 You can use the keyboard shortcut 'G' to load the room under the cursor. This only works if the cursor's coordinates match the coordinates in the room's header, which is generally the top-left corner of the room.  
-**In MAGE Themes** you can click on any tile that lies within the borders of a room. This can lead to a tile being associated with multiple rooms. If this happens you can toggle through all the rooms by pressing 'G' repeatedly
+**In MAGE Themes** you can hover over any tile that lies within the borders of a room. This can lead to a tile being associated with multiple rooms. If this happens you can toggle through all the rooms by pressing 'G' repeatedly
