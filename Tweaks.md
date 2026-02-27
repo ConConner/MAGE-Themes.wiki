@@ -5,9 +5,9 @@ Every Tweak is stored as a JSON Object. Each Tweak can store the following data:
 * **Name [String]**: Name of the Tweak
 * **Author [String]**: Name of the Tweak Author
 * *Description [String]: Description of the Tweak
-* *Tags [List<String>]: List arbitrary Tags for the Tweak
-* *Parameters [List<Parameter>]: List of parameters that can be used in patches
-* *Patches [List<Patch>]: List of patches that modify the ROM
+* *Tags [List String]: List arbitrary Tags for the Tweak
+* *Parameters [List Parameter]: List of parameters that can be used in patches
+* *Patches [List Patch]: List of patches that modify the ROM
 
 # Parameter
 A Tweak Parameter is a JSON Object that defines a configurable parameter for the user. This parameter may be used in expressions in Patches.
@@ -17,7 +17,7 @@ Each Tweak Parameter can store the following data:
 * *Description [String]: Description of the parameter
 * *Value [Number]: Default Value for the parameter
 * *Type [Value|Selection|Toggle]: Type of parameter input used in MAGE's Tweak Manager
-* *Options [List<Expression>]: List of additional information depending on the parameter Type
+* *Options [List Expression]: List of additional information depending on the parameter Type
 
 ## Parameter Types
 There are three types that a parameter can use
@@ -40,8 +40,8 @@ If a default Value is set, everything larger than 0 will be considered as checke
 # Patch
 A Tweak Patch defines a single change or a list of changes at a specific location in the ROM. Each Patch can store the following data:
 * **Offset [Expression]**: The location in ROM that the data will be written to. Parameters may be used in the offset expression.
-* **Data [List<Expression>]**: List of expressions that will evaluate to a list of bytes, which will be written to the location defined by the Offset attribute. Parameters may be used in each data expression.
-* *OldData [List<Expression>]: List of expressions that will evaluate to a list of bytes. If old data is defined, the patch checks if the old data is still present before applying the patch. Old data is ignored if the offset expression uses parameters. Parameters may not be used in the old data expressions
+* **Data [List Expression]**: List of expressions that will evaluate to a list of bytes, which will be written to the location defined by the Offset attribute. Parameters may be used in each data expression.
+* *OldData [List Expression]: List of expressions that will evaluate to a list of bytes. If old data is defined, the patch checks if the old data is still present before applying the patch. Old data is ignored if the offset expression uses parameters. Parameters may not be used in the old data expressions
 
 # Expressions
 Expressions are strings that get evaluated to a numeric value. This is done with NCalcSync, therefore, all NCalcSync expressions can be used. The Patch Offset and Patch Data attributes may reference parameters defined in the Tweaks Parameters list by using the parameter's Name attribute.  
